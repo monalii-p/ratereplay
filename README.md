@@ -1,6 +1,7 @@
 # RateReplay — Historical Currency Exposure & Payment Decision Simulator
 
 **Tagline:** *Understand your currency exposure. Compare your payment decisions.*
+
 **Deployed Link:**https://ratereplay-frontend.vercel.app/
 
 RateReplay is a full-stack financial simulation web application built for Indian small businesses (SMBs) that settle supplier invoices in US dollars (USD). It replays two historical payment dates against verified European Central Bank (ECB) reference rates from the Frankfurter API to quantify rupee cost differences, budget compliance, and historical USD-to-INR rate movements.
